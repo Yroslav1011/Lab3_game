@@ -31,7 +31,7 @@ int main() {
 
         if (win) {
             cout << "4 быка! Вы угадали число " << secret << "!" << endl;
-            break;
+            break; // finish
         } else {
             cout << bulls << " быков и " << cows << " коров." << endl;
         }
